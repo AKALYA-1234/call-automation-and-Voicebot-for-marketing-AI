@@ -1,0 +1,61 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+**/.env
+
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+**/*.sqlite
+
+# Build artifacts
+frontend/dist/
+backend/data/
+
+# Docker
+docker-compose.override.yml
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Misc
+*.bak
+*.tmp
+backend/backend_debug.txt
+backend/debug_output.txt
+git_status.txt
+git_status_output.txt
